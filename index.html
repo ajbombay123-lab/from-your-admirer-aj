@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From Your Admirer ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<div class="card" id="page1">
+<h1>💌 From Your Admirer</h1>
+<p>What is your name?</p>
+
+<input type="text" id="name" placeholder="Enter your name">
+
+<br><br>
+
+<button onclick="nextPage()">Continue</button>
+
+</div>
+
+<div class="card hidden" id="page2">
+
+<h2 id="text"></h2>
+
+<button onclick="question()">Sino? 🤔</button>
+
+</div>
+
+<div class="card hidden" id="page3">
+
+<h2>edi ako... pwede ba ako manligaw?🥺❤️</h2>
+
+<button onclick="yes()">Oo ❤️</button>
+
+<button id="noBtn">Hindi 😂</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
